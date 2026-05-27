@@ -1,0 +1,75 @@
+Nome da sessão: P.I Curso de TADS
+Data: 26/05/2026 19:12:00
+Duração: 03:02:02
+
+Moderadores:
+Univel
+
+Participantes:
+Abdiel Sauter
+Bruna Martins
+Bruno Romualdo
+Carlos
+Denilson Ruppel
+Edilson Valchak
+Eduardo cruz
+Felipe Bonfim
+Gabriel Luzzi
+Gabriela Quevedo
+Guilherme Bochi
+Gustavo Palaoro
+Heloize borelli
+Henrique
+Henrique Da Silva
+JHONATHAN HENRIQUE KEMER DIAS
+João Vitor Alberti
+Kauan Pintenho
+Lonardo Augusto
+Maria Rosario
+Mariana Martins
+Nicolly
+Renan pagani
+Rodrigo Meireles
+Ronald Krest
+Vitor Kauã da Silva Oliveira
+isamara de souza silva
+matheus alves de souza
+tiago de oliveira trespach
+
+Atividade:
++-------------------------------+-----------+-------+---------------------+----------------+---------------+--------------------+------------------+----------+
+| Nome                          | Bate-papo | Falas | Resposta a enquetes | Levantar a mão | Tempo falando | Horário de entrada | Horário de saída | Duração  |
++-------------------------------+-----------+-------+---------------------+----------------+---------------+--------------------+------------------+----------+
+| Abdiel Sauter                 | 8         | 1     | 0                   | 0              | 00:00:01      | 19:16:18           | 22:14:02         | 02:57:44 |
+| Bruna Martins                 | 1         | 0     | 0                   | 0              | 00:00:00      | 19:15:06           | 19:51:25         | 00:36:19 |
+| Bruno Romualdo                | 19        | 19    | 0                   | 0              | 00:00:49      | 19:13:20           | 22:14:02         | 03:00:42 |
+| Carlos                        | 0         | 0     | 0                   | 0              | 00:00:00      | 20:54:43           | 20:57:25         | 00:02:42 |
+| Denilson Ruppel               | 18        | 0     | 0                   | 0              | 00:00:00      | 19:17:01           | 22:13:55         | 02:56:54 |
+| Edilson Valchak               | 14        | 20    | 0                   | 0              | 00:00:27      | 19:17:53           | 22:13:55         | 02:56:02 |
+| Eduardo cruz                  | 2         | 0     | 0                   | 0              | 00:00:00      | 19:23:52           | 22:14:02         | 02:50:10 |
+| Felipe Bonfim                 | 8         | 4     | 0                   | 0              | 00:00:06      | 19:22:12           | 22:14:02         | 02:51:50 |
+| Gabriel Luzzi                 | 12        | 0     | 0                   | 0              | 00:00:00      | 19:14:36           | 22:13:55         | 02:59:19 |
+| Gabriela Quevedo              | 7         | 0     | 0                   | 0              | 00:00:00      | 20:19:21           | 22:12:15         | 01:49:59 |
+| Guilherme Bochi               | 27        | 27    | 0                   | 0              | 00:01:03      | 19:13:20           | 22:14:02         | 03:00:42 |
+| Gustavo Palaoro               | 12        | 0     | 0                   | 0              | 00:00:00      | 19:15:05           | 22:14:02         | 02:58:57 |
+| Heloize borelli               | 6         | 2     | 0                   | 0              | 00:00:04      | 19:14:32           | 22:13:45         | 02:59:13 |
+| Henrique                      | 0         | 1     | 0                   | 0              | 00:00:02      | 19:15:40           | 21:37:35         | 02:21:55 |
+| Henrique Da Silva             | 0         | 0     | 0                   | 0              | 00:00:00      | 21:37:42           | 22:14:02         | 00:36:20 |
+| JHONATHAN HENRIQUE KEMER DIAS | 10        | 0     | 0                   | 0              | 00:00:00      | 19:13:20           | 22:14:02         | 03:00:42 |
+| João Vitor Alberti            | 15        | 1     | 0                   | 0              | 00:00:01      | 19:17:00           | 22:13:55         | 02:56:55 |
+| Kauan Pintenho                | 0         | 0     | 0                   | 0              | 00:00:00      | 19:17:08           | 22:14:02         | 02:56:54 |
+| Lonardo Augusto               | 18        | 0     | 0                   | 0              | 00:00:00      | 19:13:20           | 22:14:02         | 03:00:42 |
+| Maria Rosario                 | 21        | 1     | 0                   | 0              | 00:00:01      | 19:22:22           | 22:13:55         | 02:51:33 |
+| Mariana Martins               | 14        | 1     | 0                   | 0              | 00:00:01      | 19:13:18           | 22:13:55         | 03:00:37 |
+| Nicolly                       | 16        | 0     | 0                   | 0              | 00:00:00      | 19:13:20           | 21:54:45         | 02:41:25 |
+| Renan pagani                  | 21        | 0     | 0                   | 0              | 00:00:00      | 19:14:32           | 22:13:55         | 02:59:23 |
+| Rodrigo Meireles              | 3         | 0     | 0                   | 0              | 00:00:00      | 19:20:22           | 22:13:35         | 01:06:54 |
+| Ronald Krest                  | 1         | 8     | 0                   | 0              | 00:00:12      | 19:22:21           | 22:13:55         | 02:51:34 |
+| Univel                        | 0         | 2304  | 0                   | 0              | 01:55:56      | 19:12:02           | 22:14:02         | 03:02:00 |
+| Vitor Kauã da Silva Oliveira  | 10        | 2     | 0                   | 0              | 00:00:03      | 19:17:28           | 22:13:55         | 02:56:27 |
+| isamara de souza silva        | 10        | 8     | 0                   | 0              | 00:00:14      | 19:32:04           | 22:14:02         | 02:41:58 |
+| matheus alves de souza        | 1         | 0     | 0                   | 0              | 00:00:00      | 19:16:48           | 22:13:55         | 02:57:07 |
+| tiago de oliveira trespach    | 13        | 6     | 0                   | 0              | 00:00:13      | 19:13:20           | 22:14:02         | 03:00:42 |
++-------------------------------+-----------+-------+---------------------+----------------+---------------+--------------------+------------------+----------+
+
+* Fuso horário: America/Sao_Paulo

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário de Classe e Engajamento - TADS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans min-h-screen">
+
+    <div class="container mx-auto px-4 py-6">
+        <header class="flex flex-col md:flex-row md:items-center md:justify-between border-b border-gray-800 pb-6 mb-6 gap-4">
+            <div>
+                <h1 id="class-name" class="text-3xl font-bold text-white tracking-tight">Diário de Classe & Engajamento</h1>
+                <p id="class-duration" class="text-sm text-gray-400 mt-1">Carregue a Lista Oficial para visualizar a turma e, depois, os dados da Aula.</p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row items-center gap-3">
+                <label id="btn-roster" class="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-lg cursor-pointer transition text-sm font-semibold shadow-lg w-full sm:w-auto justify-center">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>1. Carregar Lista Oficial</span>
+                    <input type="file" id="roster-input" accept=".txt" class="hidden" onchange="handleRosterSelect(event)">
+                </label>
+
+                <label id="btn-session" class="flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2.5 rounded-lg cursor-pointer transition text-sm font-semibold shadow-lg opacity-50 pointer-events-none w-full sm:w-auto justify-center">
+                    <i class="fa-solid fa-file-import"></i>
+                    <span>2. Carregar Aula (JSON / TXT)</span>
+                    <input type="file" id="json-input" accept=".json, .txt" class="hidden" onchange="handleSessionSelect(event)">
+                </label>
+            </div>
+        </header>
+
+        <div id="empty-state" class="flex flex-col items-center justify-center py-20 border-2 border-dashed border-gray-700 rounded-2xl bg-gray-800/30">
+            <i id="empty-icon" class="fa-solid fa-users-rectangle text-6xl text-gray-600 mb-4 animate-pulse"></i>
+            <h3 id="empty-title" class="text-xl font-medium text-gray-300">Aguardando Lista Oficial</h3>
+            <p id="empty-desc" class="text-gray-500 text-sm mt-1 max-w-sm text-center">Por favor, carregue primeiro o ficheiro com os Nomes e RA (ex: NomeRAFaltas.txt) para gerar a pauta.</p>
+        </div>
+
+        <div id="dashboard-content" class="hidden space-y-6">
+            
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700/50 shadow-md">
+                    <div class="flex justify-between items-start text-gray-400">
+                        <span class="text-xs font-semibold uppercase tracking-wider">Presentes / Total</span>
+                        <i class="fa-solid fa-graduation-cap text-indigo-400 text-lg"></i>
+                    </div>
+                    <p id="metric-students" class="text-2xl font-bold mt-2 text-white">0 / 0</p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700/50 shadow-md">
+                    <div class="flex justify-between items-start text-gray-400">
+                        <span class="text-xs font-semibold uppercase tracking-wider">Mensagens Chat</span>
+                        <i class="fa-solid fa-comments text-emerald-400 text-lg"></i>
+                    </div>
+                    <p id="metric-messages" class="text-2xl font-bold mt-2 text-white">-</p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700/50 shadow-md">
+                    <div class="flex justify-between items-start text-gray-400">
+                        <span class="text-xs font-semibold uppercase tracking-wider">Mãos Levantadas</span>
+                        <i class="fa-solid fa-hand text-amber-400 text-lg"></i>
+                    </div>
+                    <p id="metric-hands" class="text-2xl font-bold mt-2 text-white">-</p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700/50 shadow-md">
+                    <div class="flex justify-between items-start text-gray-400">
+                        <span class="text-xs font-semibold uppercase tracking-wider">Reações</span>
+                        <i class="fa-solid fa-face-smile text-pink-400 text-lg"></i>
+                    </div>
+                    <p id="metric-reactions" class="text-2xl font-bold mt-2 text-white">-</p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700/50 shadow-md col-span-2 md:col-span-1">
+                    <div class="flex justify-between items-start text-gray-400">
+                        <span class="text-xs font-semibold uppercase tracking-wider">Comp. Ecrã</span>
+                        <i class="fa-solid fa-desktop text-cyan-400 text-lg"></i>
+                    </div>
+                    <p id="metric-screens" class="text-2xl font-bold mt-2 text-white">-</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 justify-between items-center bg-gray-800/50 p-4 rounded-xl border border-gray-800">
+                <div class="relative w-full sm:w-72">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-3.5 text-gray-500 text-sm"></i>
+                    <input type="text" id="search-input" placeholder="Buscar aluno pelo nome ou RA..." oninput="filterTable()" class="w-full bg-gray-900 border border-gray-700 rounded-lg pl-9 pr-4 py-2 text-sm text-gray-200 focus:outline-none focus:border-indigo-500 transition">
+                </div>
+                <div class="flex gap-2 w-full sm:w-auto">
+                    <select id="sort-select" onchange="filterTable()" class="w-full sm:w-auto bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-indigo-500">
+                        <option value="name">Ordenar por: Nome (A-Z)</option>
+                        <option value="status">Ordenar por: Presença (Faltas primeiro)</option>
+                        <option value="score">Ordenar por: Maior Engajamento</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl border border-gray-700/60 overflow-hidden shadow-xl">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-gray-900/80 text-gray-400 text-xs font-semibold uppercase tracking-wider border-b border-gray-700">
+                                <th class="py-4 px-6">Aluno (Lista Oficial)</th>
+                                <th class="py-4 px-3 text-center">Status / Presença</th>
+                                <th class="py-4 px-3">Tempo Online</th>
+                                <th class="py-4 px-3 text-center">Microfone</th>
+                                <th class="py-4 px-3 text-center">Câmera</th>
+                                <th class="py-4 px-3 text-center">Interações</th>
+                                <th class="py-4 px-6 text-right">Score Engajamento</th>
+                            </tr>
+                        </thead>
+                        <tbody id="users-table-body" class="divide-y divide-gray-700/50 text-sm">
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        let officialRoster = []; 
+        let currentData = [];    
+        let sessionLoaded = false;
+        let classTeacherDuration = 0; 
+        let globalScreensharesCount = 0;
+
+        /* ====================================================
+           1. CARREGAMENTO DA LISTA OFICIAL (A Pauta)
+           ==================================================== */
+        function handleRosterSelect(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const lines = e.target.result.split(/\r?\n/);
+                    officialRoster = [];
+                    
+                    for(let i = 1; i < lines.length; i++) {
+                        if(!lines[i].trim()) continue;
+                        const parts = lines[i].split('\t');
+                        if(parts.length >= 2) {
+                            officialRoster.push({
+                                originalName: parts[0].trim(),
+                                normalizedName: normalizeString(parts[0]),
+                                ra: parts[1].trim()
+                            });
+                        }
+                    }
+
+                    document.getElementById('btn-session').classList.remove('opacity-50', 'pointer-events-none');
+                    document.getElementById('btn-roster').classList.replace('bg-emerald-600', 'bg-gray-700');
+                    document.getElementById('btn-roster').innerHTML = `<i class="fa-solid fa-check"></i><span>Turma Carregada (${officialRoster.length} alunos)</span>`;
+                    
+                    sessionLoaded = false;
+                    currentData = officialRoster.map(aluno => ({
+                        isOfficial: true,
+                        originalName: aluno.originalName,
+                        ra: aluno.ra,
+                        rawName: null, 
+                        avatarColor: getColorByChar(aluno.originalName.charAt(0)),
+                        wasPresent: false,
+                        isModerator: false,
+                        onlineTime: 0, talkTime: 0, cameraTime: 0, messages: 0, hands: 0, reactions: 0,
+                        presencePercentage: 0, engagementScore: 0, linkage: null
+                    }));
+
+                    document.getElementById('metric-students').innerText = `0 / ${officialRoster.length}`;
+                    document.getElementById('empty-state').classList.add('hidden');
+                    document.getElementById('dashboard-content').classList.remove('hidden');
+                    
+                    filterTable();
+                } catch (err) {
+                    alert('Erro ao carregar a lista oficial:\n' + err.message);
+                } finally {
+                    event.target.value = ''; 
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        /* ====================================================
+           2. LÓGICA DE CORRESPONDÊNCIA (FUZZY MATCH)
+           ==================================================== */
+        function normalizeString(str) {
+            if (!str || typeof str !== 'string') return "";
+            return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
+        }
+
+        function levenshteinDistance(a, b) {
+            if (!a || !b) return Math.max(a ? a.length : 0, b ? b.length : 0);
+            if (a.length === 0) return b.length;
+            if (b.length === 0) return a.length;
+            let matrix = Array(b.length + 1).fill(null).map(() => Array(a.length + 1).fill(null));
+            for (let i = 0; i <= a.length; i += 1) matrix[0][i] = i;
+            for (let j = 0; j <= b.length; j += 1) matrix[j][0] = j;
+            for (let j = 1; j <= b.length; j += 1) {
+                for (let i = 1; i <= a.length; i += 1) {
+                    const indicator = a[i - 1] === b[j - 1] ? 0 : 1;
+                    matrix[j][i] = Math.min(matrix[j][i - 1] + 1, matrix[j - 1][i] + 1, matrix[j - 1][i - 1] + indicator);
+                }
+            }
+            return matrix[b.length][a.length];
+        }
+
+        function getSimilarity(str1, str2) {
+            if (!str1 || !str2) return 0;
+            let maxLen = Math.max(str1.length, str2.length);
+            if (maxLen === 0) return 1.0;
+            return (maxLen - levenshteinDistance(str1, str2)) / maxLen;
+        }
+
+        function findOfficialStudent(rawName) {
+            if (officialRoster.length === 0 || !rawName) return { matchType: 'not_found', rawName: rawName };
+            let normRaw = normalizeString(rawName);
+
+            let exact = officialRoster.find(s => s.normalizedName === normRaw);
+            if (exact) return { matchType: 'exact', data: exact };
+
+            let rawParts = normRaw.split(/\s+/).filter(Boolean);
+            if (rawParts.length > 0) {
+                let subsetMatches = officialRoster.filter(s => rawParts.every(part => s.normalizedName.includes(part)));
+                if (subsetMatches.length === 1) return { matchType: 'subset', data: subsetMatches[0] };
+                if (subsetMatches.length > 1) return { matchType: 'tied', matches: subsetMatches };
+            }
+
+            let bestMatch = null, bestScore = 0;
+            for (let s of officialRoster) {
+                let score = getSimilarity(normRaw, s.normalizedName);
+                if (score > bestScore) { bestScore = score; bestMatch = s; }
+            }
+            if (bestScore >= 0.8) return { matchType: 'fuzzy', data: bestMatch, score: bestScore };
+
+            return { matchType: 'not_found', rawName: rawName };
+        }
+
+        /* ====================================================
+           3. PROCESSAMENTO DA AULA (JSON/TXT)
+           ==================================================== */
+        function handleSessionSelect(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const content = e.target.result;
+                try {
+                    if (file.name.toLowerCase().endsWith('.json')) {
+                        processJSON(JSON.parse(content));
+                    } else if (file.name.toLowerCase().endsWith('.txt')) {
+                        processTXT(content);
+                    } else {
+                        alert("Formato não suportado. Por favor insira .json ou .txt");
+                    }
+                } catch (err) { 
+                    alert('Falha ao processar os dados da aula.\n\nDetalhes do Erro:\n' + err.message + '\n\nCertifique-se que carregou o ficheiro de presenças correto.'); 
+                    console.error(err); 
+                } finally {
+                    event.target.value = ''; 
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function formatMs(ms) {
+            if (!ms || isNaN(ms) || ms <= 0) return "00:00:00";
+            let totalSeconds = Math.floor(ms / 1000);
+            return `${String(Math.floor(totalSeconds / 3600)).padStart(2, '0')}:${String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0')}:${String(totalSeconds % 60).padStart(2, '0')}`;
+        }
+        function timeStringToMs(str) {
+            if (!str || typeof str !== 'string' || !str.includes(':')) return 0;
+            const p = str.split(':'); 
+            return ((parseInt(p[0]) * 3600) + (parseInt(p[1]) * 60) + parseInt(p[2])) * 1000;
+        }
+        function getColorByChar(char) {
+            if (!char || typeof char !== 'string') return '#4B5563';
+            const colors = ['#f87171', '#fb923c', '#fbbf24', '#facc15', '#a3e635', '#4ade80', '#34d399', '#2dd4bf', '#22d3ee', '#38bdf8', '#60a5fa', '#818cf8', '#a78bfa', '#c084fc', '#e879f9'];
+            let code = char.toUpperCase().charCodeAt(0) - 65;
+            return code >= 0 && code < 26 ? colors[code % colors.length] : '#6b7280';
+        }
+
+        function processJSON(data) {
+            const className = data.name || "Aula sem Título";
+            const durationMs = (data.endedOn && data.createdOn) ? (data.endedOn - data.createdOn) : 0;
+            const dateStr = data.createdOn ? new Date(data.createdOn).toLocaleDateString('pt-PT') : 'Data Indisponível';
+            const headerStr = `Data: ${dateStr} | Duração da Aula: ${formatMs(durationMs)}`;
+            
+            globalScreensharesCount = (data.screenshares && Array.isArray(data.screenshares)) ? data.screenshares.length : 0;
+            const usersMap = {};
+            const usersObject = data.users || {};
+
+            Object.values(usersObject).forEach(user => {
+                if (!user) return;
+                
+                const nameKey = (user.name || "Utilizador Desconhecido").trim();
+                let onlineTime = 0, cameraTime = 0;
+                
+                if (user.intIds) {
+                    Object.values(user.intIds).forEach(i => {
+                        if (i && i.sessions) {
+                            i.sessions.forEach(s => {
+                                if(s.leftOn && s.registeredOn) onlineTime += (s.leftOn - s.registeredOn);
+                            });
+                        }
+                    });
+                }
+                
+                if (user.webcams && Array.isArray(user.webcams)) {
+                    user.webcams.forEach(cam => {
+                        if(cam.stoppedOn && cam.startedOn) cameraTime += (cam.stoppedOn - cam.startedOn);
+                    });
+                }
+
+                if (!usersMap[nameKey]) {
+                    usersMap[nameKey] = {
+                        rawName: nameKey, 
+                        isModerator: !!user.isModerator,
+                        onlineTime: onlineTime, 
+                        talkTime: (user.talk && user.talk.totalTime) ? user.talk.totalTime : 0, 
+                        cameraTime: cameraTime,
+                        messages: user.totalOfMessages || 0, 
+                        hands: (user.raiseHand && Array.isArray(user.raiseHand)) ? user.raiseHand.length : 0, 
+                        reactions: (user.reactions && Array.isArray(user.reactions)) ? user.reactions.length : 0,
+                    };
+                } else {
+                    usersMap[nameKey].onlineTime += onlineTime; 
+                    usersMap[nameKey].talkTime += (user.talk && user.talk.totalTime) ? user.talk.totalTime : 0;
+                    usersMap[nameKey].cameraTime += cameraTime; 
+                    usersMap[nameKey].messages += user.totalOfMessages || 0;
+                    usersMap[nameKey].hands += (user.raiseHand && Array.isArray(user.raiseHand)) ? user.raiseHand.length : 0; 
+                    usersMap[nameKey].reactions += (user.reactions && Array.isArray(user.reactions)) ? user.reactions.length : 0;
+                }
+            });
+            finalizeData(className, headerStr, durationMs, usersMap);
+        }
+
+        function processTXT(text) {
+            const lines = text.split(/\r?\n/);
+            let className = "Aula", classDateStr = "", durationMs = 0, mods = [], inMods = false, inAct = false;
+            const usersMap = {};
+            globalScreensharesCount = 0;
+
+            for (let line of lines) {
+                const t = line.trim();
+                if (!t) continue;
+                if (t.startsWith("Nome da sessão:")) { className = t.replace("Nome da sessão:", "").trim(); continue; }
+                if (t.startsWith("Data:")) { classDateStr = t.replace("Data:", "").trim(); continue; }
+                if (t.startsWith("Duração:")) { durationMs = timeStringToMs(t.replace("Duração:", "").trim()); continue; }
+                if (t.startsWith("Moderadores:")) { inMods = true; inAct = false; continue; }
+                if (t.startsWith("Participantes:") || t.startsWith("Atividade:")) { inMods = false; if (t.startsWith("Atividade:")) inAct = true; continue; }
+                if (inMods) { mods.push(t.toLowerCase()); continue; }
+
+                if (inAct && t.startsWith("|")) {
+                    let p = t.split("|").map(x => x.trim());
+                    if (p.length < 10 || p[1] === "Nome" || p[1] === "") continue;
+
+                    let name = p[1], msgs = parseInt(p[2]) || 0, hands = parseInt(p[5]) || 0;
+                    let talkTime = timeStringToMs(p[6]), onlineTime = timeStringToMs(p[9]);
+
+                    if (!usersMap[name]) {
+                        usersMap[name] = {
+                            rawName: name, 
+                            isModerator: mods.includes(name.toLowerCase()),
+                            onlineTime: onlineTime, 
+                            talkTime: talkTime, 
+                            cameraTime: 0,
+                            messages: msgs, 
+                            hands: hands, 
+                            reactions: 0
+                        };
+                    } else {
+                        usersMap[name].onlineTime += onlineTime; 
+                        usersMap[name].talkTime += talkTime;
+                        usersMap[name].messages += msgs; 
+                        usersMap[name].hands += hands;
+                    }
+                }
+            }
+            finalizeData(className, `Data: ${classDateStr || 'Indisponível'} | Duração da Aula: ${formatMs(durationMs)}`, durationMs, usersMap);
+        }
+
+        /* ====================================================
+           4. UNIÃO DE DADOS E SOLUÇÃO DO CÁLCULO DE FALTAS
+           ==================================================== */
+        function finalizeData(className, headerStr, durationMs, usersMap) {
+            sessionLoaded = true;
+            document.getElementById('class-name').innerText = className;
+            document.getElementById('class-duration').innerText = headerStr;
+
+            currentData = currentData.filter(u => u.isOfficial);
+            currentData.forEach(u => {
+                u.rawName = null; u.wasPresent = false; u.linkage = null;
+                u.onlineTime = 0; u.talkTime = 0; u.cameraTime = 0; u.messages = 0; u.hands = 0; u.reactions = 0;
+                u.presencePercentage = 0; u.engagementScore = 0;
+            });
+
+            classTeacherDuration = 0;
+            let totalMsg = 0, totalHands = 0, totalReact = 0;
+
+            Object.values(usersMap).forEach(u => {
+                if (u.isModerator && u.onlineTime > classTeacherDuration) classTeacherDuration = u.onlineTime;
+            });
+            if (classTeacherDuration === 0) classTeacherDuration = durationMs || 0;
+
+            Object.values(usersMap).forEach(u => {
+                totalMsg += u.messages; totalHands += u.hands; totalReact += u.reactions;
+
+                if (u.isModerator) {
+                    u.isOfficial = false; u.originalName = u.rawName; u.wasPresent = true;
+                    u.presencePercentage = 100; u.avatarColor = getColorByChar(u.rawName.charAt(0));
+                    u.engagementScore = 10; // CORREÇÃO: Garante nota pro professor não quebrar o .toFixed()
+                    currentData.push(u);
+                    return;
+                }
+
+                let match = findOfficialStudent(u.rawName);
+                if (match.matchType === 'exact' || match.matchType === 'subset' || match.matchType === 'fuzzy') {
+                    let student = currentData.find(c => c.ra === match.data.ra);
+                    if (student) {
+                        student.rawName = u.rawName;
+                        student.wasPresent = true;
+                        student.onlineTime += u.onlineTime; student.talkTime += u.talkTime; student.cameraTime += u.cameraTime;
+                        student.messages += u.messages; student.hands += u.hands; student.reactions += u.reactions;
+                        student.linkage = match;
+                    }
+                } else {
+                    u.isOfficial = false; u.originalName = u.rawName; u.wasPresent = true;
+                    u.linkage = match; u.avatarColor = getColorByChar(u.rawName.charAt(0));
+                    currentData.push(u);
+                }
+            });
+
+            let presentCount = 0;
+            currentData.forEach(u => {
+                if (u.isModerator) return; // Professor já teve a nota atribuída lá em cima
+                if (u.wasPresent) {
+                    u.presencePercentage = classTeacherDuration > 0 ? Math.min(Math.round((u.onlineTime / classTeacherDuration) * 100), 100) : 0;
+                    let score = (u.messages * 0.5) + (u.hands * 1.2) + (u.reactions * 0.3) + ((u.talkTime + u.cameraTime) / 60000 * 0.4);
+                    u.engagementScore = Math.min(Math.round(score * 10) / 10, 10) || 0;
+                    if (u.isOfficial) presentCount++;
+                } else {
+                    u.presencePercentage = 0; 
+                    u.engagementScore = 0; // CORREÇÃO: Garante que alunos ausentes tenham nota
+                }
+            });
+
+            document.getElementById('metric-students').innerText = `${presentCount} / ${officialRoster.length}`;
+            document.getElementById('metric-messages').innerText = totalMsg;
+            document.getElementById('metric-hands').innerText = totalHands;
+            document.getElementById('metric-reactions').innerText = totalReact;
+            document.getElementById('metric-screens').innerText = globalScreensharesCount;
+
+            filterTable();
+        }
+
+        /* ====================================================
+           5. RENDERIZAÇÃO DA TABELA (Diário de Classe)
+           ==================================================== */
+        function filterTable() {
+            const searchTerm = (document.getElementById('search-input').value || "").toLowerCase();
+            const sortBy = document.getElementById('sort-select').value;
+            const tbody = document.getElementById('users-table-body');
+            tbody.innerHTML = '';
+
+            let filtered = currentData.filter(u => 
+                (u.originalName && u.originalName.toLowerCase().includes(searchTerm)) || 
+                (u.ra && u.ra.includes(searchTerm))
+            );
+
+            filtered.sort((a, b) => {
+                if (a.isModerator && !b.isModerator) return -1;
+                if (!a.isModerator && b.isModerator) return 1;
+                
+                let nameA = a.originalName || "";
+                let nameB = b.originalName || "";
+
+                if (sortBy === 'name') return nameA.localeCompare(nameB);
+                if (sortBy === 'status') return (a.wasPresent === b.wasPresent) ? nameA.localeCompare(nameB) : (a.wasPresent ? 1 : -1);
+                
+                // CORREÇÃO DE ORDENAÇÃO POR SCORE
+                let scoreA = a.engagementScore || 0;
+                let scoreB = b.engagementScore || 0;
+                if (sortBy === 'score') return scoreB - scoreA; 
+                
+                return 0;
+            });
+
+            filtered.forEach(u => {
+                const tr = document.createElement('tr');
+                let rowClasses = "transition text-gray-300 ";
+
+                if (u.isModerator) rowClasses += "bg-indigo-950/20 border-l-4 border-indigo-500 font-medium";
+                else if (!sessionLoaded) rowClasses += "opacity-70 bg-gray-800/20"; 
+                else if (!u.wasPresent && u.isOfficial) rowClasses += "bg-red-950/10 border-l-2 border-red-800 opacity-60"; 
+                else rowClasses += "hover:bg-gray-700/30"; 
+                
+                tr.className = rowClasses;
+
+                let safeName = u.originalName || "Desconhecido";
+                let identityHtml = '';
+                
+                if (u.isModerator) {
+                    identityHtml = `<span class="font-medium text-white block">${safeName}</span><span class="text-[10px] bg-indigo-900/60 text-indigo-300 px-1.5 py-0.5 rounded border border-indigo-700/50">Professor / Moderador</span>`;
+                } else if (u.isOfficial) {
+                    identityHtml = `
+                        <span class="font-bold text-gray-200 block truncate max-w-[250px]" title="${safeName}">${safeName}</span>
+                        <div class="flex items-center gap-2 mt-0.5">
+                            <span class="text-[10px] bg-gray-700 text-gray-300 px-1.5 py-0.5 rounded">RA: ${u.ra || 'N/A'}</span>
+                            ${u.wasPresent && u.rawName && u.rawName !== safeName ? `<span class="text-[9px] text-gray-500 italic">Entrou como: ${u.rawName}</span>` : ''}
+                        </div>
+                    `;
+                } else {
+                    identityHtml = `
+                        <span class="font-medium text-amber-400 block">${safeName}</span>
+                        <span class="text-[10px] bg-amber-900/60 text-amber-300 px-1.5 py-0.5 rounded border border-amber-700/50">Visitante / Não Matriculado</span>
+                    `;
+                }
+
+                let statusHtml = '';
+                if (!sessionLoaded) {
+                    statusHtml = `<span class="text-xs text-gray-500 italic">Aguardando Aula</span>`;
+                } else if (u.isModerator) {
+                    statusHtml = `<span class="text-indigo-400 font-bold text-sm"><i class="fa-solid fa-star text-xs mr-1"></i>Referência</span>`;
+                } else if (!u.wasPresent) {
+                    statusHtml = `<span class="bg-red-900/80 text-red-200 text-[11px] font-bold px-2 py-1 rounded">AUSENTE</span>`;
+                } else {
+                    let pColor = u.presencePercentage >= 75 ? "text-emerald-400" : (u.presencePercentage >= 50 ? "text-amber-400" : "text-red-400");
+                    statusHtml = `<span class="${pColor} font-bold text-sm">${u.presencePercentage}%</span>`;
+                }
+
+                let showMetrics = sessionLoaded && u.wasPresent;
+                
+                // BLINDAGEM PRINCIPAL: Garante que o score exista (Mesmo pro professor ou alunos não computados)
+                let safeScore = u.engagementScore || 0;
+                let bColor = safeScore >= 7 ? 'bg-emerald-500' : (safeScore >= 4 ? 'bg-amber-500' : 'bg-red-500');
+                let initial = safeName.length > 0 ? safeName.charAt(0).toUpperCase() : '?';
+
+                tr.innerHTML = `
+                    <td class="py-3.5 px-6 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold shadow-inner" style="background-color: ${u.avatarColor || '#4B5563'}">
+                            ${initial}
+                        </div>
+                        <div>${identityHtml}</div>
+                    </td>
+                    <td class="py-3.5 px-3 text-center">${statusHtml}</td>
+                    <td class="py-3.5 px-3 font-mono text-xs ${showMetrics ? 'text-gray-300' : 'text-gray-600'}">${showMetrics ? formatMs(u.onlineTime) : '-'}</td>
+                    <td class="py-3.5 px-3 text-center font-mono text-xs ${showMetrics && u.talkTime > 0 ? 'text-emerald-400 font-semibold' : 'text-gray-600'}">${showMetrics && u.talkTime > 0 ? `<i class="fa-solid fa-microphone text-[11px] mr-1"></i>${formatMs(u.talkTime)}` : '-'}</td>
+                    <td class="py-3.5 px-3 text-center font-mono text-xs ${showMetrics && u.cameraTime > 0 ? 'text-cyan-400 font-semibold' : 'text-gray-600'}">${showMetrics && u.cameraTime > 0 ? `<i class="fa-solid fa-video text-[11px] mr-1"></i>${formatMs(u.cameraTime)}` : '-'}</td>
+                    <td class="py-3.5 px-3 text-center">
+                        ${showMetrics && (u.messages > 0 || u.hands > 0) ? `
+                            <div class="flex justify-center gap-3 text-xs font-semibold">
+                                <span class="${u.messages > 0 ? 'text-white' : 'text-gray-600'}" title="Mensagens"><i class="fa-solid fa-comment mr-1"></i>${u.messages}</span>
+                                <span class="${u.hands > 0 ? 'text-amber-400' : 'text-gray-600'}" title="Mãos Levantadas"><i class="fa-solid fa-hand mr-1"></i>${u.hands}</span>
+                            </div>
+                        ` : '<span class="text-gray-600">-</span>'}
+                    </td>
+                    <td class="py-3.5 px-6 text-right">
+                        ${showMetrics ? `
+                            <div class="flex items-center justify-end gap-3">
+                                <div class="w-20 bg-gray-700 rounded-full h-2 overflow-hidden hidden sm:block">
+                                    <div class="h-full ${bColor}" style="width: ${(safeScore / 10) * 100}%"></div>
+                                </div>
+                                <span class="font-bold text-sm text-white">${safeScore.toFixed(1)}</span>
+                            </div>
+                        ` : '<span class="text-gray-600">-</span>'}
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+    </script>
+</body>
+</html>

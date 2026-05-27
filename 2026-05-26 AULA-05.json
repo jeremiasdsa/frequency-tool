@@ -1,0 +1,1311 @@
+{
+    "intId": "cd014f7c625b2f1cd64e3570ce29e57843d642f8-1779833520227",
+    "extId": "12942ddd-e238-4062-b2b1-087cf4359966-1778007256",
+    "name": "P.I Curso de TADS",
+    "learningDashboardDisabled": false,
+    "downloadSessionDataEnabled": true,
+    "other": {
+        "learning-dashboard-learn-more-link": "https://link.elos.vc/Bo0qbP",
+        "learning-dashboard-feedback-link": "https://link.elos.vc/kDx1iP"
+    },
+    "users": {
+        "guest_9994623979-1": {
+            "userKey": "guest_9994623979-1",
+            "extId": "guest_9994623979",
+            "intIds": {
+                "w_czq8vrssmpke": {
+                    "intId": "w_czq8vrssmpke",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779834132751,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "Felipe Bonfim",
+            "isModerator": false,
+            "color": "#4527a0",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 5373,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 8,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9991018934-1": {
+            "userKey": "guest_9991018934-1",
+            "extId": "guest_9991018934",
+            "intIds": {
+                "w_z9zzved7rtqs": {
+                    "intId": "w_z9zzved7rtqs",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833740915,
+                            "leftOn": 1779835225265
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Henrique",
+            "isModerator": false,
+            "color": "#1976d2",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 1495,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 0,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "90291-1": {
+            "userKey": "90291-1",
+            "extId": "90291",
+            "intIds": {
+                "w_uybrntxgv0c7": {
+                    "intId": "w_uybrntxgv0c7",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833600264,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "JHONATHAN HENRIQUE KEMER DIAS",
+            "isModerator": false,
+            "color": "#4a148c",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779834719664,
+                1779844210257
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 10,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9990103964-1": {
+            "userKey": "guest_9990103964-1",
+            "extId": "guest_9990103964",
+            "intIds": {
+                "w_gwdcwvalhxib": {
+                    "intId": "w_gwdcwvalhxib",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833821734,
+                            "leftOn": 1779844435274
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Denilson Ruppel",
+            "isModerator": false,
+            "color": "#5e35b1",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779834590554,
+                1779844112889
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 18,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "88309-1": {
+            "userKey": "88309-1",
+            "extId": "88309",
+            "intIds": {
+                "w_hlsy8jpkhwuu": {
+                    "intId": "w_hlsy8jpkhwuu",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833672327,
+                            "leftOn": 1779837925275
+                        }
+                    ],
+                    "userLeftFlag": true
+                },
+                "w_0a0xoitdesfb": {
+                    "intId": "w_0a0xoitdesfb",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779839337421,
+                            "leftOn": 1779844425264
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Heloize borelli",
+            "isModerator": false,
+            "color": "#6a1b9a",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 3985,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779835961027
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 5,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9992681047-1": {
+            "userKey": "guest_9992681047-1",
+            "extId": "guest_9992681047",
+            "intIds": {
+                "w_naqkdb2i3g6g": {
+                    "intId": "w_naqkdb2i3g6g",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779834022457,
+                            "leftOn": 1779837235274
+                        }
+                    ],
+                    "userLeftFlag": true
+                },
+                "w_njeoi1voqf7q": {
+                    "intId": "w_njeoi1voqf7q",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779843614842,
+                            "leftOn": 1779844415274
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Rodrigo Meireles",
+            "isModerator": false,
+            "color": "#6a1b9a",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779834857386,
+                1779844361722
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 3,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9992398440-1": {
+            "userKey": "guest_9992398440-1",
+            "extId": "guest_9992398440",
+            "intIds": {
+                "w_uvdshqvbtzwq": {
+                    "intId": "w_uvdshqvbtzwq",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779834142448,
+                            "leftOn": 1779844435274
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Maria Rosario",
+            "isModerator": false,
+            "color": "#3949ab",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 984,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779844237198
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 21,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "90192-1": {
+            "userKey": "90192-1",
+            "extId": "90192",
+            "intIds": {
+                "w_eb3ved3af8ai": {
+                    "intId": "w_eb3ved3af8ai",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833778187,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "Abdiel Sauter",
+            "isModerator": false,
+            "color": "#0d47a1",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 990,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779844070914
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 8,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9995421549-1": {
+            "userKey": "guest_9995421549-1",
+            "extId": "guest_9995421549",
+            "intIds": {
+                "w_y44y1nkgxea9": {
+                    "intId": "w_y44y1nkgxea9",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779837561777,
+                            "leftOn": 1779842325274
+                        }
+                    ],
+                    "userLeftFlag": true
+                },
+                "w_dwdllno2gd9u": {
+                    "intId": "w_dwdllno2gd9u",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779842500752,
+                            "leftOn": 1779844335274
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Gabriela Quevedo",
+            "isModerator": false,
+            "color": "#283593",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779844152227
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 7,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9993174184-1": {
+            "userKey": "guest_9993174184-1",
+            "extId": "guest_9993174184",
+            "intIds": {
+                "w_rnrp7whf6cid": {
+                    "intId": "w_rnrp7whf6cid",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779839683698,
+                            "leftOn": 1779839845274
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Carlos",
+            "isModerator": false,
+            "color": "#7b1fa2",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 0,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9994518661-1": {
+            "userKey": "guest_9994518661-1",
+            "extId": "guest_9994518661",
+            "intIds": {
+                "w_awiiumzhnyd3": {
+                    "intId": "w_awiiumzhnyd3",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833600180,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "Lonardo Augusto",
+            "isModerator": false,
+            "color": "#311b92",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779834176861
+                },
+                {
+                    "name": "👍",
+                    "sentOn": 1779834307965
+                }
+            ],
+            "raiseHand": [
+                1779834756828,
+                1779844225324
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 18,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "88309-2": {
+            "userKey": "88309-2",
+            "extId": "88309",
+            "intIds": {
+                "w_3ny7wgjui4ov": {
+                    "intId": "w_3ny7wgjui4ov",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779837874160,
+                            "leftOn": 1779839365264
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Heloize borelli",
+            "isModerator": false,
+            "color": "#1976d2",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 1,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "63582-1": {
+            "userKey": "63582-1",
+            "extId": "63582",
+            "intIds": {
+                "w_xiux8xnfol75": {
+                    "intId": "w_xiux8xnfol75",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833522686,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "Univel",
+            "isModerator": true,
+            "color": "#7b1fa2",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 6962066,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [
+                {
+                    "startedOn": 1779833579841,
+                    "stoppedOn": 1779833944926
+                },
+                {
+                    "startedOn": 1779834157437,
+                    "stoppedOn": 1779844420226
+                }
+            ],
+            "totalOfMessages": 0,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9994484582-1": {
+            "userKey": "guest_9994484582-1",
+            "extId": "guest_9994484582",
+            "intIds": {
+                "w_a0i61wgi0l2i": {
+                    "intId": "w_a0i61wgi0l2i",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779842262437,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Henrique Da Silva",
+            "isModerator": false,
+            "color": "#5e35b1",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779844172777,
+                1779844191872
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 0,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9991315815-1": {
+            "userKey": "guest_9991315815-1",
+            "extId": "guest_9991315815",
+            "intIds": {
+                "w_ov1loslvlj9p": {
+                    "intId": "w_ov1loslvlj9p",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779834141172,
+                            "leftOn": 1779844435275
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Ronald Krest",
+            "isModerator": false,
+            "color": "#512da8",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 10276,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779834179171
+                },
+                {
+                    "name": "👍",
+                    "sentOn": 1779844398339
+                }
+            ],
+            "raiseHand": [
+                1779834861161
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 1,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9997324644-1": {
+            "userKey": "guest_9997324644-1",
+            "extId": "guest_9997324644",
+            "intIds": {
+                "w_q464tdbr7cq4": {
+                    "intId": "w_q464tdbr7cq4",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833820968,
+                            "leftOn": 1779844435278
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "João Vitor Alberti",
+            "isModerator": false,
+            "color": "#4a148c",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 1011,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779834170918
+                },
+                {
+                    "name": "👍",
+                    "sentOn": 1779837171546
+                },
+                {
+                    "name": "👍",
+                    "sentOn": 1779844409413
+                }
+            ],
+            "raiseHand": [
+                1779844219284
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 15,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9995490324-1": {
+            "userKey": "guest_9995490324-1",
+            "extId": "guest_9995490324",
+            "intIds": {
+                "w_exqj8xdkgy6j": {
+                    "intId": "w_exqj8xdkgy6j",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833705919,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Gustavo Palaoro",
+            "isModerator": false,
+            "color": "#3949ab",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779834769204,
+                1779844177258
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 12,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9992814161-1": {
+            "userKey": "guest_9992814161-1",
+            "extId": "guest_9992814161",
+            "intIds": {
+                "w_a7sbkoy6neku": {
+                    "intId": "w_a7sbkoy6neku",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833600225,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "Bruno Romualdo",
+            "isModerator": false,
+            "color": "#4527a0",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 50342,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779834178604
+                },
+                {
+                    "name": "👍",
+                    "sentOn": 1779843915101
+                },
+                {
+                    "name": "👏",
+                    "sentOn": 1779843922441
+                }
+            ],
+            "raiseHand": [
+                1779834559630,
+                1779836511277,
+                1779836554039,
+                1779844104829
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 19,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "90292-1": {
+            "userKey": "90292-1",
+            "extId": "90292",
+            "intIds": {
+                "w_01ymr19oksei": {
+                    "intId": "w_01ymr19oksei",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779834724444,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "isamara de souza silva",
+            "isModerator": false,
+            "color": "#512da8",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 13465,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779844404782
+                }
+            ],
+            "raiseHand": [
+                1779843706913
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 10,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9997476904-1": {
+            "userKey": "guest_9997476904-1",
+            "extId": "guest_9997476904",
+            "intIds": {
+                "w_hqvefq6oxrvq": {
+                    "intId": "w_hqvefq6oxrvq",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833808231,
+                            "leftOn": 1779844435276
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "matheus alves de souza",
+            "isModerator": false,
+            "color": "#7b1fa2",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779844247207
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 1,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9996017884-1": {
+            "userKey": "guest_9996017884-1",
+            "extId": "guest_9996017884",
+            "intIds": {
+                "w_yzhqhbqocdlt": {
+                    "intId": "w_yzhqhbqocdlt",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833600599,
+                            "leftOn": 1779843285264
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Nicolly",
+            "isModerator": false,
+            "color": "#3949ab",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779834177600
+                },
+                {
+                    "name": "👍",
+                    "sentOn": 1779837188114
+                },
+                {
+                    "name": "👎",
+                    "sentOn": 1779837197671
+                }
+            ],
+            "raiseHand": [
+                1779834828532
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 16,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9991506394-1": {
+            "userKey": "guest_9991506394-1",
+            "extId": "guest_9991506394",
+            "intIds": {
+                "w_s9nl2dri63pr": {
+                    "intId": "w_s9nl2dri63pr",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833600206,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "tiago de oliveira trespach",
+            "isModerator": false,
+            "color": "#512da8",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 13254,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 13,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9991198418-2": {
+            "userKey": "guest_9991198418-2",
+            "extId": "guest_9991198418",
+            "intIds": {
+                "w_4snzjwtv4ta6": {
+                    "intId": "w_4snzjwtv4ta6",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779834134240,
+                            "leftOn": 1779844435275
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Edilson Valchak",
+            "isModerator": false,
+            "color": "#311b92",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 26953,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779834187059
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 14,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9992114200-1": {
+            "userKey": "guest_9992114200-1",
+            "extId": "guest_9992114200",
+            "intIds": {
+                "w_udg003rrszff": {
+                    "intId": "w_udg003rrszff",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833672307,
+                            "leftOn": 1779844435279
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Renan pagani",
+            "isModerator": false,
+            "color": "#7b1fa2",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779834852265,
+                1779844274305,
+                1779844353540
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 21,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9994127603-1": {
+            "userKey": "guest_9994127603-1",
+            "extId": "guest_9994127603",
+            "intIds": {
+                "w_lfoawdhotysy": {
+                    "intId": "w_lfoawdhotysy",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833706046,
+                            "leftOn": 1779835885275
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Bruna Martins",
+            "isModerator": false,
+            "color": "#5e35b1",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779834179663
+                }
+            ],
+            "raiseHand": [
+                1779834513977
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 1,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "90250-1": {
+            "userKey": "90250-1",
+            "extId": "90250",
+            "intIds": {
+                "w_zkoysjzbxze8": {
+                    "intId": "w_zkoysjzbxze8",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833848325,
+                            "leftOn": 1779844435276
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Vitor Kauã da Silva Oliveira",
+            "isModerator": false,
+            "color": "#283593",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 2498,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "😐",
+                    "sentOn": 1779837204662
+                },
+                {
+                    "name": "👍",
+                    "sentOn": 1779844405909
+                }
+            ],
+            "raiseHand": [
+                1779844377020
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 10,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9995510854-1": {
+            "userKey": "guest_9995510854-1",
+            "extId": "guest_9995510854",
+            "intIds": {
+                "w_b462proiwl9h": {
+                    "intId": "w_b462proiwl9h",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833828943,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "Kauan Pintenho",
+            "isModerator": false,
+            "color": "#311b92",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779834181180
+                }
+            ],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 0,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9991198418-1": {
+            "userKey": "guest_9991198418-1",
+            "extId": "guest_9991198418",
+            "intIds": {
+                "w_fpcotc0j5cox": {
+                    "intId": "w_fpcotc0j5cox",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833873930,
+                            "leftOn": 1779834145265
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Edilson Valchak",
+            "isModerator": false,
+            "color": "#1565c0",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 0,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9991989267-1": {
+            "userKey": "guest_9991989267-1",
+            "extId": "guest_9991989267",
+            "intIds": {
+                "w_0n52iraw9vtv": {
+                    "intId": "w_0n52iraw9vtv",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833600138,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "Guilherme Bochi",
+            "isModerator": false,
+            "color": "#5e35b1",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 62558,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [
+                {
+                    "name": "👍",
+                    "sentOn": 1779834310846
+                }
+            ],
+            "raiseHand": [
+                1779843928785
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 27,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "90191-1": {
+            "userKey": "90191-1",
+            "extId": "90191",
+            "intIds": {
+                "w_eh17mcdrczbz": {
+                    "intId": "w_eh17mcdrczbz",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833676077,
+                            "leftOn": 1779844435279
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Gabriel Luzzi",
+            "isModerator": false,
+            "color": "#4a148c",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779834901811,
+                1779834912546,
+                1779844144951
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 12,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "88278-1": {
+            "userKey": "88278-1",
+            "extId": "88278",
+            "intIds": {
+                "w_kxatscdgybvc": {
+                    "intId": "w_kxatscdgybvc",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779834232920,
+                            "leftOn": 1779844442261
+                        }
+                    ],
+                    "userLeftFlag": false
+                }
+            },
+            "name": "Eduardo cruz",
+            "isModerator": false,
+            "color": "#0d47a1",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779834601768,
+                1779844123586
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 2,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9991018934-2": {
+            "userKey": "guest_9991018934-2",
+            "extId": "guest_9991018934",
+            "intIds": {
+                "w_pyi03w7clgqw": {
+                    "intId": "w_pyi03w7clgqw",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779835223723,
+                            "leftOn": 1779842255274
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Henrique",
+            "isModerator": false,
+            "color": "#311b92",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 0,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 0,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        },
+        "guest_9995152959-1": {
+            "userKey": "guest_9995152959-1",
+            "extId": "guest_9995152959",
+            "intIds": {
+                "w_asvmmpbgnkjw": {
+                    "intId": "w_asvmmpbgnkjw",
+                    "sessions": [
+                        {
+                            "registeredOn": 1779833598561,
+                            "leftOn": 1779844435279
+                        }
+                    ],
+                    "userLeftFlag": true
+                }
+            },
+            "name": "Mariana Martins",
+            "isModerator": false,
+            "color": "#303f9f",
+            "isDialIn": false,
+            "answers": {},
+            "pluginUserData": {},
+            "talk": {
+                "totalTime": 998,
+                "lastTalkStartedOn": 0
+            },
+            "reactions": [],
+            "raiseHand": [
+                1779844243181
+            ],
+            "away": [],
+            "webcams": [],
+            "totalOfMessages": 14,
+            "totalOfSharedNotes": 0,
+            "totalOfWhiteboardAnnotations": 0
+        }
+    },
+    "pluginUserDataCardTitles": [],
+    "polls": {},
+    "screenshares": [
+        {
+            "startedOn": 1779834293393,
+            "stoppedOn": 1779836087146
+        },
+        {
+            "startedOn": 1779836100573,
+            "stoppedOn": 1779844418480
+        }
+    ],
+    "presentationSlides": [
+        {
+            "presentationId": "af46fe3411fe23c30cbf8a34b4fdfae69f7ab47e-1779833520249",
+            "pageNum": 1,
+            "setOn": 1779833521605,
+            "presentationName": "default.pdf"
+        }
+    ],
+    "createdOn": 1779833520250,
+    "endedOn": 1779844442261
+}
